@@ -8,7 +8,7 @@
 <details>
   <summary><b>Boundaries</b></summary>
   <br>
-  I'm diagnosed autistic, please be patient. I may seem less expressive than you expect, but that doesn't mean I don't care. I mostly interact using actions — feel free to ask if I'm checking the chat. I may refuse to interact without explaining my reasons.
+  <b>I'm diagnosed autistic</b>, please be patient. I may seem less expressive than you expect, but that doesn't mean I don't care. I mostly interact using actions — feel free to ask if I'm checking the chat. I may refuse to interact without explaining my reasons.
 </details>
 <br>
 <details>
