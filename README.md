@@ -14,5 +14,5 @@
 <details>
   <summary><b>DNI (Do Not Interact)</b></summary>
   <br>
-  <b>ableism</b>, under 14, offensive humor, sexual themes + <a href="https://dni-list-basic-eng.carrd.co/">basic DNI</a>
+  <b>ableism</b>, under 16 (I can make an exception), offensive humor, sexual themes + <a href="https://dni-list-basic-eng.carrd.co/">basic DNI</a>
 </details>
