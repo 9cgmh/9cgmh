@@ -1,6 +1,6 @@
 <b>Statuses:</b><br>
 🟢 online — I'm reading the chat<br>
-🌙 away — I'm not reading the chat, near the keyboard<br>
+🌙 away — I'm not reading the chat, I may see whispers and answer them<br>
 • afk — away from keyboard, I may see whispers and answer them later
 
 <br>
