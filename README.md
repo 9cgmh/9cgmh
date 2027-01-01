@@ -3,18 +3,16 @@
 🌙 away — I'm not reading the chat, near the keyboard<br>
 • afk — away from keyboard, I may see whispers and answer them later
 
-<br><br>
+<br>
 
 <details>
   <summary><b>Boundaries</b></summary>
   <br>
   I'm diagnosed autistic, please be patient. I may seem less expressive than you expect, but that doesn't mean I don't care. I mostly interact using actions — feel free to ask if I'm checking the chat. I may refuse to interact without explaining my reasons.
 </details>
-
 <br>
-
 <details>
   <summary><b>DNI (Do Not Interact)</b></summary>
   <br>
-  <b>ableism</b>, under 14, constant offensive humor, sexual themes + <a href="https://dni-list-basic-eng.carrd.co/">basic DNI</a>
+  <b>ableism</b>, under 14, offensive humor, sexual themes + <a href="https://dni-list-basic-eng.carrd.co/">basic DNI</a>
 </details>
